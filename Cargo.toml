@@ -1,0 +1,7 @@
+[package]
+name = "rust-velleman-interface"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hidapi = { version = "2.6.7", default-features = false, features = ["linux-static-libusb"] }
